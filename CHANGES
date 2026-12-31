@@ -1,2 +1,9 @@
+1.0.2 2026-12-31
+  - sessions.tsv: session_id with the prefix ses-, as in the folder names. sessions.json: session_id described, one misspelled key corrected. The published files are kept in sourcedata/sessions-1.0.0/.
+  - 24 events.tsv: empty cells of two numeric columns filled with n/a.
+  - 90 eeg.json: MiscChannelCount renamed to MISCChannelCount, value 0 unchanged.
+  - dataset_description.json: BIDSVersion 1.11.1, a placeholder in SourceDatasets removed.
+  - README: section 'NEMAR curation changes'.
+
 1.0.0 2025-04-15
   - First Upload
