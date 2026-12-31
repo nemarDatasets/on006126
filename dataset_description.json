@@ -12,7 +12,9 @@
   "Funding": [
     "Insitute for Cognitive Neuroscience - Higher School of Economics"
   ],
-  "ReferencesAndLinks": [],
+  "ReferencesAndLinks": [
+    "https://example.com/publication"
+  ],
   "License": "CC0",
   "GeneratedBy": [
     {
